@@ -1,0 +1,78 @@
+#####################################################################################
+#        _  __          _                    ____   _       _                _      #
+#       | |/ /   __ _  | |_   ___   _   _   / ___| | |__   (_)  ___    ___  | |     #
+#       | ' /   / _` | | __| / __| | | | | | |     | '_ \  | | / __|  / _ \ | |     #
+#       | . \  | (_| | | |_  \__ \ | |_| | | |___  | | | | | | \__ \ |  __/ | |     #
+#       |_|\_\  \__,_|  \__| |___/  \__,_|  \____| |_| |_| |_| |___/  \___| |_|     #
+#                                                                                   #
+#####################################################################################
+#-                         *\ Created by Katsutori Studio © /*                     -#
+#####################################################################################
+#                                                                                   #
+# - How to add a new block:                                                         #
+# 1. Add the block to the appropriate section (e.g., chisel-blocks, chisel-ores).   #
+# 2. Replace [MATERIAL] with the actual material name (e.g., STONE, OAK_LOG).       #
+# OPTIONAL: if the block is a custom from itemsAdder use prefix [ITEMS_ADDER].      #
+#                                                                                   #
+# 3. Finish the block is now available for chiseling.                               #
+#                                                                                   #
+#####################################################################################
+
+chisel-blocks:
+  cobblestones:
+    - '[MATERIAL] COBBLESTONE'
+    - '[MATERIAL] MOSSY_COBBLESTONE'
+
+  slabs:
+    - '[MATERIAL] STONE_SLAB'
+    - '[MATERIAL] BRICK_SLAB'
+    - '[MATERIAL] QUARTZ_SLAB'
+    - '[MATERIAL] COBBLESTONE_SLAB'
+    - '[MATERIAL] RED_SANDSTONE_SLAB'
+    - '[MATERIAL] NETHER_BRICK_SLAB'
+    - '[MATERIAL] POLISHED_ANDESITE_SLAB'
+    - '[MATERIAL] BLACKSTONE_SLAB'
+    - '[MATERIAL] DEEPSLATE_TILE_SLAB'
+    - '[MATERIAL] PURPUR_SLAB'
+    - '[MATERIAL] POLISHED_DEEPSLATE_SLAB'
+    - '[MATERIAL] TUFF_SLAB'
+    - '[MATERIAL] BAMBOO_SLAB'
+    - '[MATERIAL] GRANITE_SLAB'
+    - '[MATERIAL] POLISHED_DIORITE_SLAB'
+    - '[MATERIAL] MUD_BRICK_SLAB'
+
+  stairs:
+    - '[MATERIAL] STONE_STAIRS'
+    - '[MATERIAL] BRICK_STAIRS'
+    - '[MATERIAL] QUARTZ_STAIRS'
+    - '[MATERIAL] COBBLESTONE_STAIRS'
+    - '[MATERIAL] RED_SANDSTONE_STAIRS'
+    - '[MATERIAL] NETHER_BRICK_STAIRS'
+    - '[MATERIAL] POLISHED_ANDESITE_STAIRS'
+    - '[MATERIAL] BLACKSTONE_STAIRS'
+    - '[MATERIAL] DEEPSLATE_TILE_STAIRS'
+    - '[MATERIAL] PURPUR_STAIRS'
+    - '[MATERIAL] POLISHED_DEEPSLATE_STAIRS'
+    - '[MATERIAL] TUFF_STAIRS'
+    - '[MATERIAL] BAMBOO_STAIRS'
+    - '[MATERIAL] GRANITE_STAIRS'
+    - '[MATERIAL] POLISHED_DIORITE_STAIRS'
+    - '[MATERIAL] MUD_BRICK_STAIRS'
+
+  walls:
+    - '[MATERIAL] BRICK_WALL'
+    - '[MATERIAL] RED_SANDSTONE_WALL'
+    - '[MATERIAL] MOSSY_COBBLESTONE_WALL'
+    - '[MATERIAL] STONE_BRICK_WALL'
+    - '[MATERIAL] POLISHED_BLACKSTONE_WALL'
+    - '[MATERIAL] MUD_BRICK_WALL'
+    - '[MATERIAL] BLACKSTONE_WALL'
+    - '[MATERIAL] POLISHED_DEEPSLATE_WALL'
+    - '[MATERIAL] TUFF_WALL'
+    - '[MATERIAL] GRANITE_WALL'
+    - '[MATERIAL] NETHER_BRICK_WALL'
+    - '[MATERIAL] PRISMARINE_WALL'
+    - '[MATERIAL] ANDESITE_WALL'
+    - '[MATERIAL] DIORITE_WALL'
+    - '[MATERIAL] SANDSTONE_WALL'
+    - '[MATERIAL] END_STONE_BRICK_WALL'

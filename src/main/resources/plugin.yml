@@ -1,0 +1,18 @@
+name: KatsuChisel
+version: '${project.version}'
+main: com.github.maazapan.katsuChisel.KatsuChisel
+api-version: 1.16
+softdepend:
+  - ItemsAdder
+  - Oraxen
+  - WorldGuard
+  - RedProtect
+  - GriefPrevention
+  - Towny
+  - Lands
+
+commands:
+  kchisel:
+    aliases:
+      - ktchisel
+      - chisel

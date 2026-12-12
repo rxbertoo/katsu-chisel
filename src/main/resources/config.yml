@@ -1,0 +1,63 @@
+#####################################################################################
+#        _  __          _                    ____   _       _                _      #
+#       | |/ /   __ _  | |_   ___   _   _   / ___| | |__   (_)  ___    ___  | |     #
+#       | ' /   / _` | | __| / __| | | | | | |     | '_ \  | | / __|  / _ \ | |     #
+#       | . \  | (_| | | |_  \__ \ | |_| | | |___  | | | | | | \__ \ |  __/ | |     #
+#       |_|\_\  \__,_|  \__| |___/  \__,_|  \____| |_| |_| |_| |___/  \___| |_|     #
+#                                                                                   #
+#####################################################################################
+#-                         *\ Created by Katsutori Studio © /*                     -#
+#####################################################################################
+
+config:
+
+  # Permission can use the chisel tool.
+  permission-to-use:
+    enable: true
+    permission: ktchisel.use
+
+  # Chisel tool item configuration
+  # This item is used to chisel blocks in the game.
+  chisel-item:
+    id: SHEARS
+    display_name: "&e★ &fChisel Tool"
+    lore:
+      - "&8| #989898 Right-click to open menu"
+      - "&8| #989898 Left-click to chisel"
+
+  # Chisel inventory
+  # This inventory is used to select blocks for chiseling.
+  inventory:
+    size: 36
+    title: "       &8ᴄʜɪꜱᴇʟ ꜱᴇʟᴇᴄᴛ ʙʟᴏᴄᴋ"
+
+    block-item:
+      lore:
+        - "#989898(Click to select this block)"
+
+    items:
+      1:
+        id: GRAY_STAINED_GLASS_PANE
+        slots:
+          - 27
+          - 28
+          - 29
+          - 33
+          - 34
+          - 35
+      2:
+        id: PLAYER_HEAD
+        slot: 31
+        action: CLOSE
+        display_name: "&cClose Menu"
+        texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViNTg4YjIxYTZmOThhZDFmZjRlMDg1YzU1MmRjYjA1MGVmYzljYWI0MjdmNDYwNDhmMThmYzgwMzQ3NWY3In19fQ=="
+
+# Messages configuration
+# This file contains all the messages used in the plugin.
+# It allows customization of the text displayed to players.
+messages:
+  no-args: "&cPlease complete the command. Example: &7(/ktchisel <reload/give>)"
+  no-permission: "&cYou don't have permission to do this."
+  no-player: "&cThat player is not online."
+  reloaded: "&aThe plugin has been reloaded."
+  give-item: "&aYou have received the chisel item."
